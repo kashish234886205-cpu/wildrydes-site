@@ -5,6 +5,6 @@ window._config = {
         region: 'eu-north-1' 
     },
     api: {
-        invokeUrl: '' // e.g. https://rc7nyt4tql.execute-api.us-west-2.amazonaws.com/prod',
+        invokeUrl: 'https://82o9wm7jo0.execute-api.eu-north-1.amazonaws.com/prod' 
     }
 };
